@@ -1,3 +1,14 @@
+> **uCAN note:** this is the [candleLight](https://github.com/candle-usb/candleLight_fw) gs_usb firmware adapted for the [USB CAN Converter (UCCB)](https://ucandevices.github.io/uccb.html).
+> With it the UCCB appears on Linux as a native SocketCAN interface (`can0`) through the mainline `gs_usb` driver – no `slcand` needed:
+>
+> ```bash
+> sudo ip link set can0 up type can bitrate 500000
+> candump can0
+> ```
+>
+> Download a build from [Releases](https://github.com/UsbCANConverter-UCCbasic/UCCB_GS_Embedded/releases) and flash it over USB DFU with STM32CubeProgrammer.
+> To go back to SLCAN, flash the [UCCBEmbedded](https://github.com/UsbCANConverter-UCCbasic/UCCBEmbedded/releases) firmware. Product page and where to buy: [ucandevices.github.io/uccb.html](https://ucandevices.github.io/uccb.html).
+
 # candleLight_gsusb
 [![Build Status](https://travis-ci.org/candle-usb/candleLight_fw.svg?branch=master)](https://travis-ci.org/candle-usb/candleLight_fw)
 
